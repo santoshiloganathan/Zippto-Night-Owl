@@ -1,0 +1,23 @@
+# Zippto Night Owl: Python Dependencies
+# Core data analysis and numerical computing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Statistical testing and experiment analysis (M4)
+scipy>=1.10.0
+
+# Data visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Interactive notebooks
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# SQL / MySQL connectivity (M3)
+SQLAlchemy>=2.0.0
+PyMySQL>=1.1.0
+mysql-connector-python>=8.1.0
+
+# Optional: environment variables for database credentials
+python-dotenv>=1.0.0

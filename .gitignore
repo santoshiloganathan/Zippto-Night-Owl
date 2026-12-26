@@ -1,0 +1,64 @@
+# Environment variables / secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private project datasets
+data/
+
+# Power BI packaged files and embedded data
+*.pbix
+*.abf
+
+# Original dashboard backups
+dashboard/backup_original/
+
+# Power BI local settings
+**/localSettings.json
+
+# Python generated files
+*.pyc
+__pycache__/
+
+# Temporary files
+*.log
+
+# Company-provided private project data
+data/
+outputs/
+reports/
+notebooks/
+
+# Power BI packaged reports
+*.pbix
+*.abf
+
+# Original dashboard backups
+dashboard/backup_original/
+
+
+# Original Power BI files - keep Dark Edition only
+/dashboard/Zippto_Night_Owl.Report/
+/dashboard/Zippto_Night_Owl.SemanticModel/
+/dashboard/Zippto_Night_Owl.pbip
+/dashboard/zippto_cfo_theme.json
+
+# Local machine-specific files
+.DS_Store
+Thumbs.db
