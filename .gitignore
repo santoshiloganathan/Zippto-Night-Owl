@@ -62,3 +62,7 @@ dashboard/backup_original/
 # Local machine-specific files
 .DS_Store
 Thumbs.db
+
+# Allow aggregated CSVs required by the public Streamlit dashboard
+!streamlit_app/data/
+!streamlit_app/data/*.csv

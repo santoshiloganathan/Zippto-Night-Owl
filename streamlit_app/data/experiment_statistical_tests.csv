@@ -1,0 +1,11 @@
+metric,unit,free_delivery,control,abs_diff,rel_lift_pct,ci_95_low,ci_95_high,test_used,p_value,significant_5pct
+Night Conversion Rate (%),"Customer (all 42,000)",21.5281,21.175,0.3531,1.67,-0.4307,1.1369,Two-proportion z-test (unpooled Wald CI),0.377279,False
+Night Orders / Assigned User,"Customer (all 42,000)",0.746706,0.650129,0.096577,14.85,0.067828,0.126167,"Customer bootstrap (B=5000, Welch p=1.66e-10, MW p=0.016)",1.20032e-10,True
+Night Orders / Converted User (Frequency),Converted customer (conditional),3.4685,3.0703,0.3982,12.97,0.3301,0.4664,"Customer bootstrap (B=5000, Welch p=2.17e-29)",0.0,True
+Night AOV (₹ / order),"Customer-clustered ratio (all 42,000)",475.54,474.54,0.99,0.21,-3.98,6.21,"Customer-level ratio bootstrap (B=5000, seed=42)",0.701585,False
+"Variable CM / Night Order (Pre-Refund, ₹)",Customer-clustered ratio (excl. fixed store),37.26,61.99,-24.73,-39.89,-25.87,-23.59,"Customer-level ratio bootstrap (B=5000, seed=42)",0.0,True
+"Variable CM / Assigned User (Pre-Refund, ₹)","Customer (all 42,000; excl. fixed store)",27.8211,40.2984,-12.4774,-30.96,-14.1521,-10.8052,"Customer-level bootstrap (B=5000, seed=42)",0.0,True
+"Variable CM / Assigned User (Refund-Adj. 22%, ₹)","Customer (all 42,000; excl. fixed store)",25.7081,38.4422,-12.7341,-33.13,-14.3428,-11.121,"Customer-level bootstrap (B=5000, seed=42)",0.0,True
+"Full CM / Assigned User (Incl. Store Cost, Pre-Refund, ₹)","Customer (all 42,000; store cost allocated)",-24.5768,-5.4058,-19.1711,,-20.4897,-17.8514,"Customer-level bootstrap (B=5000, seed=42)",0.0,True
+"Full CM / Night Order (Incl. Store Cost, Pre-Refund, ₹)",Customer-clustered ratio (incl. fixed store),-32.91,-8.31,-24.6,,-26.24,-23.03,"Customer-level ratio bootstrap (B=5000, seed=42)",0.0,True
+Night Refund Rate (% of GMV),Customer-clustered ratio,2.7048,2.7349,-0.0301,-1.1,-0.3868,0.3318,"Customer-level ratio bootstrap (B=5000, seed=42)",0.868713,False

@@ -1,0 +1,13 @@
+segment,cost_component,delivered_orders,total_cost_inr,cost_per_order_inr,share_of_segment_cost_pct
+Night,Rider Cost,29343,1701894.0,58.0,42.89
+Night,Packaging Cost (₹7/order),29343,205401.0,7.0,5.18
+Night,"Night Store Fixed Cost (₹2,300/store-night)",29343,2060800.0,70.23,51.93
+Night,Total Costs,29343,3968095.0,135.23,100.0
+Day,Rider Cost,144383,5026270.0,34.81,83.26
+Day,Packaging Cost (₹7/order),144383,1010681.0,7.0,16.74
+Day,"Night Store Fixed Cost (₹2,300/store-night)",144383,0.0,0.0,0.0
+Day,Total Costs,144383,6036951.0,41.81,100.0
+Total (Since Launch),Rider Cost,173726,6728164.0,38.73,67.25
+Total (Since Launch),Packaging Cost (₹7/order),173726,1216082.0,7.0,12.15
+Total (Since Launch),"Night Store Fixed Cost (₹2,300/store-night)",173726,2060800.0,11.86,20.6
+Total (Since Launch),Total Costs,173726,10005046.0,57.59,100.0
